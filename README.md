@@ -8,8 +8,8 @@
 
 A timeline of Korean slang, from 2020 to now.
 
-<img src="https://img.shields.io/badge/terms-188-d63a1f?style=flat" alt="188 terms">
-<img src="https://img.shields.io/badge/sources-50-d63a1f?style=flat" alt="50 sources">
+<img src="https://img.shields.io/badge/terms-198-d63a1f?style=flat" alt="198 terms">
+<img src="https://img.shields.io/badge/sources-62-d63a1f?style=flat" alt="62 sources">
 <img src="https://img.shields.io/badge/years-2020%E2%80%93now-161614?style=flat" alt="Years: 2020 to now">
 <img src="https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-767369?style=flat" alt="Stack: HTML, CSS, JS">
 <img src="https://img.shields.io/badge/build-none-767369?style=flat" alt="Build: none">
@@ -139,7 +139,7 @@ Labels are then packed into lanes above and below the line, so busy months stay 
 
 ## Credits
 
-- **Sources:** the 50 articles and records behind the dates are on the [Sources](https://jamieryu.com/yojeumal/sources/) page.
+- **Sources:** the 62 articles and records behind the dates are on the [Sources](https://jamieryu.com/yojeumal/sources/) page.
 - **Type:** [Paperlogy](https://github.com/fonts-archive/Paperlogy), loaded from jsDelivr. Without that connection, the site falls back to the device's Korean font.
 
 > [!IMPORTANT]
